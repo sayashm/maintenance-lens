@@ -1,0 +1,239 @@
+[
+    {
+        "id": "q001",
+        "question": "What is the bearing lubrication interval?",
+        "answers": [
+            "500 operating hours",
+            "every 500 operating hours"
+        ],
+        "page_number": 3,
+        "has_answer": true,
+        "category": "direct",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": "bearing lubrication every 500 operating hours"
+    },
+    {
+        "id": "q002",
+        "question": "How often should the pump bearings be lubricated?",
+        "answers": [
+            "500 operating hours",
+            "every 500 operating hours"
+        ],
+        "page_number": 3,
+        "has_answer": true,
+        "category": "paraphrased",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": "bearing lubrication every 500 operating hours"
+    },
+    {
+        "id": "q003",
+        "question": "What is the purchase price of the pump?",
+        "answers": [],
+        "page_number": null,
+        "has_answer": false,
+        "category": "unanswerable",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": null
+    },
+    {
+        "id": "q004",
+        "question": "What is the rated output of the motor?",
+        "answers": [
+            "7.5 kW"
+        ],
+        "page_number": 2,
+        "has_answer": true,
+        "category": "direct",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": "rated output of 7.5 kW"
+    },
+    {
+        "id": "q005",
+        "question": "What is the part number of the mechanical seal kit?",
+        "answers": [
+            "NM-S240"
+        ],
+        "page_number": 5,
+        "has_answer": true,
+        "category": "direct",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": "mechanical seal kit has part number NM-S240"
+    },
+    {
+        "id": "q006",
+        "question": "How long are maintenance records kept?",
+        "answers": [
+            "three years"
+        ],
+        "page_number": 3,
+        "has_answer": true,
+        "category": "paraphrased",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": "maintenance archive retention period is three years"
+    },
+    {
+        "id": "q007",
+        "question": "What is the fault code for excessive vibration?",
+        "answers": [
+            "F02"
+        ],
+        "page_number": 4,
+        "has_answer": true,
+        "category": "direct",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": "Fault F02 represents excessive vibration"
+    },
+    {
+        "id": "q008",
+        "question": "What is the expected service life of the pump?",
+        "answers": [],
+        "page_number": null,
+        "has_answer": false,
+        "category": "unanswerable",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": null
+    },
+    {
+        "id": "q009",
+        "question": "What is the nominal supply frequency?",
+        "answers": [
+            "50 Hz"
+        ],
+        "page_number": 2,
+        "has_answer": true,
+        "category": "direct",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": "nominal supply frequency is 50 Hz"
+    },
+    {
+        "id": "q010",
+        "question": "Which cabinet holds the spare impeller?",
+        "answers": [
+            "C-04",
+            "cabinet C-04"
+        ],
+        "page_number": 5,
+        "has_answer": true,
+        "category": "paraphrased",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": "spare impeller is stored in cabinet C-04"
+    },
+    {
+        "id": "q011",
+        "question": "What is the supplier's telephone number?",
+        "answers": [],
+        "page_number": null,
+        "has_answer": false,
+        "category": "unanswerable",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": null
+    },
+    {
+        "id": "q012",
+        "question": "What is the pressure?",
+        "answers": [],
+        "page_number": null,
+        "has_answer": false,
+        "category": "ambiguous",
+        "document": "centrifugal_pump_manual.pdf",
+        "evidence": null
+    },
+    {
+        "id": "q013",
+        "question": "Who first proposed the internal combustion principles mentioned in the diesel engine history?",
+        "answers": [
+            "Sadi Carnot"
+        ],
+        "page_number": 22,
+        "has_answer": true,
+        "category": "direct",
+        "document": "DOE-HDBK-1018-93_VOL1.pdf",
+        "evidence": "internal combustion principles first proposed by Sadi Carnot"
+    },
+    {
+        "id": "q014",
+        "question": "What material is the cylinder block generally made from?",
+        "answers": [
+            "cast iron"
+        ],
+        "page_number": 26,
+        "has_answer": true,
+        "category": "direct",
+        "document": "DOE-HDBK-1018-93_VOL1.pdf",
+        "evidence": "a single unit made from cast iron"
+    },
+    {
+        "id": "q015",
+        "question": "Where on the crankshaft is the flywheel situated?",
+        "answers": [
+            "one end",
+            "on one end",
+            "one end of the crankshaft",
+            "on one end of the crankshaft"
+        ],
+        "page_number": 29,
+        "has_answer": true,
+        "category": "paraphrased",
+        "document": "DOE-HDBK-1018-93_VOL1.pdf",
+        "evidence": "flywheel is located on one end of the crankshaft"
+    },
+    {
+        "id": "q016",
+        "question": "What is the highest point of travel by the piston called?",
+        "answers": [
+            "top dead center",
+            "top dead center (TDC)",
+            "TDC"
+        ],
+        "page_number": 37,
+        "has_answer": true,
+        "category": "direct",
+        "document": "DOE-HDBK-1018-93_VOL1.pdf",
+        "evidence": "highest point of travel by the piston is called top dead center (TDC)"
+    },
+    {
+        "id": "q017",
+        "question": "What percentage range does the handbook give for a four-cycle diesel's mechanical efficiency?",
+        "answers": [
+            "82 to 90 percent",
+            "about 82 to 90 percent"
+        ],
+        "page_number": 39,
+        "has_answer": true,
+        "category": "paraphrased",
+        "document": "DOE-HDBK-1018-93_VOL1.pdf",
+        "evidence": "mechanical efficiency of a four-cycle diesel is about 82 to 90 percent"
+    },
+    {
+        "id": "q018",
+        "question": "What is the order number printed for the handbook?",
+        "answers": [
+            "DE93012178"
+        ],
+        "page_number": 2,
+        "has_answer": true,
+        "category": "direct",
+        "document": "DOE-HDBK-1018-93_VOL1.pdf",
+        "evidence": "Order No. DE93012178"
+    },
+    {
+        "id": "q019",
+        "question": "What was the 2025 retail price of this handbook?",
+        "answers": [],
+        "page_number": null,
+        "has_answer": false,
+        "category": "unanswerable",
+        "document": "DOE-HDBK-1018-93_VOL1.pdf",
+        "evidence": null
+    },
+    {
+        "id": "q020",
+        "question": "What is the efficiency?",
+        "answers": [],
+        "page_number": null,
+        "has_answer": false,
+        "category": "ambiguous",
+        "document": "DOE-HDBK-1018-93_VOL1.pdf",
+        "evidence": null
+    }
+]

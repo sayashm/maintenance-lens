@@ -220,8 +220,9 @@ The UI tests cover evidence highlighting, HTML escaping, missing inputs, success
 
 ## Roadmap
 
-- **Version 1:** TF-IDF baseline, extractive QA, source attribution, evaluation, and local demo. The baseline evaluation and UI helper tests are complete. Public release remains subject to confirming project licensing and third-party data permissions.
-- **Version 2:** Introduce a semantic embedding retriever while preserving the TF-IDF baseline; compare both with the same reader, dataset, retrieval depths, and answerability settings. Report retrieval quality, answer quality, latency, and error categories.
+- **Version 1 (Released):** TF-IDF retrieval, extractive question answering, source attribution, evaluation, Gradio interface, and 104 passing automated tests.
+
+- **Version 2 (Planned):** Semantic embedding retrieval and comparative evaluation against the TF-IDF baseline, using the same dataset and reader model.
 
 ## Data, attribution, and safety
 
@@ -233,4 +234,10 @@ The project is an educational AI engineering prototype. Do not rely on its answe
 
 ## License
 
-Project licensing and third-party data redistribution terms must be confirmed before a public release. No additional license grant is asserted by this README.
+The source code of MaintenanceLens is released under
+the [MIT License](LICENSE).
+
+Third-party models and documents are subject to their
+respective licenses and redistribution terms.
+
+Copyright (c) 2026 Sajjad Ayashm.
